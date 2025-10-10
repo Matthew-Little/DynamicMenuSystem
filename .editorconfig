@@ -1,0 +1,13 @@
+root = true
+# C# Files
+[*.cs]
+
+# Indentation and Spacing
+indent_style = tab
+
+# New Line Preferences
+end_of_line = lf
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+charset = utf-8
