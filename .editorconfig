@@ -1,4 +1,4 @@
-## apparently required if you want to use this editor config in this project folder and not a different .editorconfig file
+## apparently required if you want to use this editor config in this project folder and not a different .editorconfig file from further up the file structure
 root = true
 
 ##################################
