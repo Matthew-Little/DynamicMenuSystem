@@ -1,22 +1,62 @@
+## apparently required if you want to use this editor config in this project folder and not a different .editorconfig file
 root = true
 
-[*]
-# New Line Preferences
-end_of_line = lf
-
-# C# Files
+##################################
+# Base Formatting & Encoding     #
+##################################
 [*.cs]
-
-# Indentation and Spacing
 indent_style = tab
-
-# New Line Preferences
+end_of_line = lf
+charset = utf-8
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-charset = utf-8
+##################################
+# General Code Style             #
+##################################
 
-# C# Coding Conventions
-csharp_style_var_elsewhere = false
+# Never use var always declare your types
 csharp_style_var_for_built_in_types = false
-csharp_style_var_when_type_is_apparent = false
+csharp_style_var_when_type_is_apparent = true
+csharp_style_var_elsewhere = false
+
+# Explicit 'this.' required for all members
+dotnet_style_qualification_for_field = true
+dotnet_style_qualification_for_property = true
+dotnet_style_qualification_for_method = true
+dotnet_style_qualification_for_event = true
+
+# Require explicit access modifiers 
+dotnet_style_require_accessibility_modifiers = always:error
+
+# Suggest Readonly fields where possible
+dotnet_style_readonly_field = true:suggestion
+
+# Prefers modern C# initializers
+dotnet_style_object_initializer = true:suggestion
+dotnet_style_collection_initializer = true:suggestion
+
+# Prefers auto properties over backing fields
+dotnet_style_prefer_auto_properties = true:suggestion
+
+# Prefers simplifying boolean expressions and null checks
+dotnet_style_prefer_simplified_boolean_expressions = true:suggestion
+dotnet_style_prefer_is_null_check_over_reference_equality_method = true:suggestion
+
+
+# Prefers avoiding the arrow (expression) syntax and using more traditional syntax
+csharp_style_prefer_switch_expression = never
+csharp_style_expression_bodied_methods = never
+csharp_style_expression_bodied_properties = never
+csharp_style_expression_bodied_accessors = never
+
+# Null syntax
+dotnet_style_coalesce_expression = true:suggestion
+dotnet_style_null_propagation = true:suggestion
+
+# Prefer to not have to name anonymous type members
+dotnet_style_prefer_inferred_anonymous_type_member_names = true:error
+
+# Braces and newlines
+csharp_new_line_before_open_brace = all
+
