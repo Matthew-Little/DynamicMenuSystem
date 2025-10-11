@@ -1,2 +1,11 @@
 # Dynamic Menu System (For Godot)
 When completed this tool should help to quickly and easily create menus using data and the godot editor
+
+## Requirements
+- Data driven menu (i.e. using json or other data to generate the menu options)
+- Menu can display multiple item types (i.e. buttons, checkboxes, sliders)
+- Submenus accesible from parent menus
+- player can interact with the menu options via gamepad or  KB+M
+- ability to easily wire events to menu items as necessary
+- ability to create multiple menu styles (i.e. Veritcal, Horizontal, Grid Based)
+- ability to apply custom themes and styling
