@@ -9,3 +9,7 @@ When completed this tool should help to quickly and easily create menus using da
 - ability to easily wire events to menu items as necessary
 - ability to create multiple menu styles (i.e. Vertical, Horizontal, Grid Based)
 - ability to apply custom themes and styling
+
+### Other Details
+This repo includes UML diagram(s) in the form of .uxf files
+These files can be viewed with [UMLet](https://www.umlet.com/) which can be installed as a [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=TheUMLetTeam.umlet) and viewed in your IDE if you prefer.
