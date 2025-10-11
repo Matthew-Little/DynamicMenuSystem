@@ -7,5 +7,5 @@ When completed this tool should help to quickly and easily create menus using da
 - Submenus accesible from parent menus
 - player can interact with the menu options via gamepad or  KB+M
 - ability to easily wire events to menu items as necessary
-- ability to create multiple menu styles (i.e. Veritcal, Horizontal, Grid Based)
+- ability to create multiple menu styles (i.e. Vertical, Horizontal, Grid Based)
 - ability to apply custom themes and styling
