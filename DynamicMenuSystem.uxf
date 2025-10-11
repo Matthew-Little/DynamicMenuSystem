@@ -1,0 +1,11 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>320</x><y>100</y><w>100</w><h>110</h></coordinates><panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+MenuItemType
+--
+Button
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>410</x><y>140</y><w>210</w><h>40</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+</panel_attributes><additional_attributes>188;20;10;20</additional_attributes></element><element><id>UMLClass</id><coordinates><x>600</x><y>90</y><w>220</w><h>150</h></coordinates><panel_attributes>MenuItem
+--
+- itemType: MenuItemType
+- itemLabel: Label</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>590</x><y>350</y><w>220</w><h>150</h></coordinates><panel_attributes>Menu
+--
+- menuItems: List&lt;MenuItem&gt;</panel_attributes><additional_attributes></additional_attributes></element></diagram>
